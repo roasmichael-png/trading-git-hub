@@ -1,15 +1,15 @@
 {
-  "timestamp": "2026-12-02",
+  "timestamp": "2026-12-03",
   "scanner1": [
     {
       "symbol": "INTU",
       "sector": "\ud83d\udcbb Tech",
-      "close": 273.71,
+      "close": 266.49,
       "rating": "WATCH",
       "note": "Deeply oversold, MACD turning up",
-      "entry": 273.71,
-      "stop": 254.55,
-      "target": 322.98,
+      "entry": 266.49,
+      "stop": 247.84,
+      "target": 314.46,
       "scanner": 1
     }
   ],
@@ -17,12 +17,12 @@
     {
       "symbol": "INTU",
       "sector": "\ud83d\udcbb Tech",
-      "close": 273.71,
-      "rating": "BUY",
-      "note": "Loose reversal | StochRSI 13.1 | MACD turning",
-      "entry": 273.71,
-      "stop": 254.55,
-      "target": 322.98,
+      "close": 266.49,
+      "rating": "WATCH",
+      "note": "Loose reversal | StochRSI 18.1 | MACD turning",
+      "entry": 266.49,
+      "stop": 247.84,
+      "target": 314.46,
       "scanner": 2
     },
     {
@@ -30,54 +30,10 @@
       "sector": "\ud83e\ude99 Crypto",
       "close": 1.97,
       "rating": "WATCH",
-      "note": "Loose reversal | StochRSI 24.1 | MACD turning",
+      "note": "Loose reversal | StochRSI 26.1 | MACD turning",
       "entry": 1.97,
       "stop": 1.83,
       "target": 2.32,
-      "scanner": 2
-    },
-    {
-      "symbol": "SPCE",
-      "sector": "\ud83d\ude80 Space",
-      "close": 1.17,
-      "rating": "WATCH",
-      "note": "Loose reversal | StochRSI 20.8 | MACD turning",
-      "entry": 1.17,
-      "stop": 1.09,
-      "target": 1.38,
-      "scanner": 2
-    },
-    {
-      "symbol": "AMD",
-      "sector": "\ud83d\udcbb Tech",
-      "close": 463.73,
-      "rating": "WATCH",
-      "note": "Loose reversal | StochRSI 25.4 | MACD turning",
-      "entry": 463.73,
-      "stop": 431.27,
-      "target": 547.2,
-      "scanner": 2
-    },
-    {
-      "symbol": "CEG",
-      "sector": "\u26a1 Energy",
-      "close": 253.42,
-      "rating": "WATCH",
-      "note": "Loose reversal | StochRSI 29.1 | MACD turning",
-      "entry": 253.42,
-      "stop": 235.68,
-      "target": 299.04,
-      "scanner": 2
-    },
-    {
-      "symbol": "RUN",
-      "sector": "\u26a1 Energy",
-      "close": 7.16,
-      "rating": "WATCH",
-      "note": "Loose reversal | StochRSI 25.2 | MACD turning",
-      "entry": 7.16,
-      "stop": 6.66,
-      "target": 8.45,
       "scanner": 2
     }
   ],
