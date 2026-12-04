@@ -1,28 +1,16 @@
 {
-  "timestamp": "2026-12-03",
-  "scanner1": [
-    {
-      "symbol": "INTU",
-      "sector": "\ud83d\udcbb Tech",
-      "close": 266.49,
-      "rating": "WATCH",
-      "note": "Deeply oversold, MACD turning up",
-      "entry": 266.49,
-      "stop": 247.84,
-      "target": 314.46,
-      "scanner": 1
-    }
-  ],
+  "timestamp": "2026-12-04",
+  "scanner1": [],
   "scanner2": [
     {
       "symbol": "INTU",
       "sector": "\ud83d\udcbb Tech",
-      "close": 266.49,
+      "close": 276.79,
       "rating": "WATCH",
-      "note": "Loose reversal | StochRSI 18.1 | MACD turning",
-      "entry": 266.49,
-      "stop": 247.84,
-      "target": 314.46,
+      "note": "Loose reversal | StochRSI 24.2 | MACD turning",
+      "entry": 276.79,
+      "stop": 257.41,
+      "target": 326.61,
       "scanner": 2
     },
     {
@@ -30,7 +18,7 @@
       "sector": "\ud83e\ude99 Crypto",
       "close": 1.97,
       "rating": "WATCH",
-      "note": "Loose reversal | StochRSI 26.1 | MACD turning",
+      "note": "Loose reversal | StochRSI 26.9 | MACD turning",
       "entry": 1.97,
       "stop": 1.83,
       "target": 2.32,
