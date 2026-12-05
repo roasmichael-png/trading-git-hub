@@ -1,8 +1,8 @@
 name: Kalshi Prediction Market Scanner
 
 on:
-  schedule:
-    - cron: '0 15 * * *'  # 8:00 AM PDT / 7:00 AM PST daily (after pre-market report)
+  # schedule:  # turned off at owner request 2026-12-04
+    # - cron: '0 15 * * *'  # 8:00 AM PDT / 7:00 AM PST daily (after pre-market report)
   workflow_dispatch:
 
 jobs:

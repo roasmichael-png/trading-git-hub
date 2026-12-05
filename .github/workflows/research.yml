@@ -1,8 +1,8 @@
 name: Pre-Market Research
 
 on:
-  schedule:
-    - cron: '0 13 * * *'  # 6:00 AM PDT / 5:00 AM PST daily
+  # schedule:  # turned off at owner request 2026-12-04
+    # - cron: '0 13 * * *'  # 6:00 AM PDT / 5:00 AM PST daily
   workflow_dispatch:
 
 jobs:

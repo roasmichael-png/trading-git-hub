@@ -1,8 +1,8 @@
 name: Daily Stock Scanner
 
 on:
-  schedule:
-    - cron: '0 14 * * *'  # 7:00 AM PDT (California / Pacific time)
+  # schedule:  # turned off at owner request 2026-12-04
+    # - cron: '0 14 * * *'  # 7:00 AM PDT (California / Pacific time)
   workflow_dispatch:          # allow manual runs from GitHub
 
 jobs:

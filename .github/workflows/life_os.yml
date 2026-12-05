@@ -1,8 +1,8 @@
 name: Life OS Daily Brief
 
 on:
-  schedule:
-    - cron: '0 13 * * *'  # 8am EST (UTC-5) / 9am EDT (UTC-4) — runs daily
+  # schedule:  # turned off at owner request 2026-12-04
+    # - cron: '0 13 * * *'  # 8am EST (UTC-5) / 9am EDT (UTC-4) — runs daily
   workflow_dispatch:        # allows manual trigger from GitHub UI
 
 jobs:

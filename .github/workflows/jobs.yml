@@ -1,8 +1,8 @@
 name: Weekly Job Postings Scanner
 
 on:
-  schedule:
-    - cron: '0 14 * * 2'  # 9:00 AM EST (14:00 UTC) every Tuesday
+  # schedule:  # turned off at owner request 2026-12-04
+    # - cron: '0 14 * * 2'  # 9:00 AM EST (14:00 UTC) every Tuesday
   workflow_dispatch:
 
 jobs:
